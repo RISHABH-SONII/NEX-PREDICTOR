@@ -20,7 +20,8 @@ class PreferenceScreen extends StatefulWidget {
   State<PreferenceScreen> createState() => _PreferenceScreenState();
 }
 
-class _PreferenceScreenState extends State<PreferenceScreen> with TickerProviderStateMixin {
+class _PreferenceScreenState extends State<PreferenceScreen>
+    with TickerProviderStateMixin {
   final ExamService _examService = ExamService();
   final PredictionSessionService _sessionService = PredictionSessionService();
   final TextEditingController _rankController = TextEditingController();
@@ -140,7 +141,8 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               CircularProgressIndicator(
-                valueColor: AlwaysStoppedAnimation<Color>(AppColors.bluePrimary),
+                valueColor:
+                    AlwaysStoppedAnimation<Color>(AppColors.bluePrimary),
               ),
               SizedBox(height: 16),
               Text(
@@ -227,13 +229,15 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
               Row(
                 children: [
                   IconButton(
-                    icon: const Icon(Icons.settings_outlined, color: AppColors.gray600),
+                    icon: const Icon(Icons.settings_outlined,
+                        color: AppColors.gray600),
                     onPressed: () {},
                   ),
                   const SizedBox(width: 8),
                   TextButton.icon(
                     onPressed: _handleLogout,
-                    icon: const Icon(Icons.logout_rounded, color: AppColors.redDark, size: 18),
+                    icon: const Icon(Icons.logout_rounded,
+                        color: AppColors.redDark, size: 18),
                     label: const Text(
                       'Logout',
                       style: TextStyle(
@@ -242,7 +246,8 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
                       ),
                     ),
                     style: TextButton.styleFrom(
-                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                      padding: const EdgeInsets.symmetric(
+                          horizontal: 12, vertical: 8),
                       backgroundColor: AppColors.redAccent.withOpacity(0.08),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(8),
@@ -275,7 +280,7 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
         ),
       ),
       padding: EdgeInsets.symmetric(
-        horizontal: isDesktop ? 48.0 : 24.0,
+        horizontal: isDesktop ? 48.0 : 32.0,
         vertical: 36.0,
       ),
       child: Center(
@@ -300,7 +305,7 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
                         Text(
                           'Predictor Setup',
                           style: TextStyle(
-                            fontSize: 22.sp,
+                            fontSize: isDesktop ? 22 : 18,
                             fontWeight: FontWeight.w800,
                             color: AppColors.white,
                             letterSpacing: 0.5,
@@ -312,7 +317,7 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
                     Text(
                       'Specify your entrance exam profile below to generate accurate, state-of-the-art college cutoff predictions.',
                       style: TextStyle(
-                        fontSize: 13.sp,
+                        fontSize: isDesktop ? 13 : 12,
                         fontWeight: FontWeight.w400,
                         color: AppColors.white.withOpacity(0.85),
                         height: 1.4,
@@ -527,7 +532,7 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
           ),
         ],
       ),
-      padding: EdgeInsets.all(isDesktop ? 36.sp : 24.sp),
+      padding: EdgeInsets.all(isDesktop ? 36 : 24),
       child: AnimatedSize(
         duration: const Duration(milliseconds: 300),
         curve: Curves.easeInOut,
@@ -596,11 +601,13 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
         const SizedBox(height: 10),
         DropdownButtonFormField<ExamType>(
           value: _selectedExam,
-          icon: const Icon(Icons.arrow_drop_down_circle_outlined, color: AppColors.bluePrimary),
+          icon: const Icon(Icons.arrow_drop_down_circle_outlined,
+              color: AppColors.bluePrimary),
           decoration: InputDecoration(
             fillColor: AppColors.white,
             filled: true,
-            contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+            contentPadding:
+                const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
               borderSide: const BorderSide(color: AppColors.gray300),
@@ -611,7 +618,8 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: const BorderSide(color: AppColors.bluePrimary, width: 2),
+              borderSide:
+                  const BorderSide(color: AppColors.bluePrimary, width: 2),
             ),
           ),
           hint: const Text(
@@ -623,7 +631,8 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
               value: exam,
               child: Row(
                 children: [
-                  const Icon(Icons.school_outlined, color: AppColors.bluePrimary, size: 20),
+                  const Icon(Icons.school_outlined,
+                      color: AppColors.bluePrimary, size: 20),
                   const SizedBox(width: 10),
                   Text(
                     exam.name,
@@ -686,7 +695,8 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
             fillColor: AppColors.white,
             filled: true,
             prefixIcon: const Icon(Icons.tag, color: AppColors.bluePrimary),
-            contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+            contentPadding:
+                const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
               borderSide: const BorderSide(color: AppColors.gray300),
@@ -697,10 +707,14 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: const BorderSide(color: AppColors.bluePrimary, width: 2),
+              borderSide:
+                  const BorderSide(color: AppColors.bluePrimary, width: 2),
             ),
           ),
-          style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: AppColors.navyDark),
+          style: const TextStyle(
+              fontWeight: FontWeight.bold,
+              fontSize: 15,
+              color: AppColors.navyDark),
           onChanged: (_) {
             setState(() {});
           },
@@ -732,11 +746,13 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
         const SizedBox(height: 10),
         DropdownButtonFormField<Category>(
           value: _selectedCategory,
-          icon: const Icon(Icons.arrow_drop_down_circle_outlined, color: AppColors.bluePrimary),
+          icon: const Icon(Icons.arrow_drop_down_circle_outlined,
+              color: AppColors.bluePrimary),
           decoration: InputDecoration(
             fillColor: AppColors.white,
             filled: true,
-            contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+            contentPadding:
+                const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
               borderSide: const BorderSide(color: AppColors.gray300),
@@ -747,7 +763,8 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: const BorderSide(color: AppColors.bluePrimary, width: 2),
+              borderSide:
+                  const BorderSide(color: AppColors.bluePrimary, width: 2),
             ),
           ),
           hint: const Text(
@@ -759,7 +776,8 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
               value: category,
               child: Row(
                 children: [
-                  const Icon(Icons.people_outline_rounded, color: AppColors.bluePrimary, size: 20),
+                  const Icon(Icons.people_outline_rounded,
+                      color: AppColors.bluePrimary, size: 20),
                   const SizedBox(width: 10),
                   Text(
                     category.name,
@@ -943,14 +961,16 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
           setState(() => _isSubmitHovered = false);
         }
       },
-      cursor: canClick ? SystemMouseCursors.click : SystemMouseCursors.forbidden,
+      cursor:
+          canClick ? SystemMouseCursors.click : SystemMouseCursors.forbidden,
       child: GestureDetector(
         onTap: canClick ? _submit : null,
         child: AnimatedContainer(
           duration: const Duration(milliseconds: 250),
           curve: Curves.easeOutCubic,
           height: 52,
-          transform: Matrix4.translationValues(0.0, _isSubmitHovered ? -2.0 : 0.0, 0.0),
+          transform: Matrix4.translationValues(
+              0.0, _isSubmitHovered ? -2.0 : 0.0, 0.0),
           decoration: BoxDecoration(
             gradient: canClick
                 ? const LinearGradient(
@@ -966,7 +986,9 @@ class _PreferenceScreenState extends State<PreferenceScreen> with TickerProvider
                     BoxShadow(
                       color: AppColors.blueHover.withOpacity(0.25),
                       blurRadius: _isSubmitHovered ? 24 : 12,
-                      offset: _isSubmitHovered ? const Offset(0, 8) : const Offset(0, 4),
+                      offset: _isSubmitHovered
+                          ? const Offset(0, 8)
+                          : const Offset(0, 4),
                     ),
                   ]
                 : null,

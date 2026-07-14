@@ -70,6 +70,7 @@ flutter:
     - assets/data/images/
     - assets/data/colleges.json
     - assets/data/exam_configs.json
+    - assets/screenshots/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
