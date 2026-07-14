@@ -1,0 +1,214 @@
+[
+  {
+    "id": 1,
+    "code": "KCET",
+    "name": "KCET",
+    "rankLabel": "KCET Rank",
+    "requiresCategory": true,
+    "requiresGender": true,
+    "requiresRural": true,
+    "requireLocalMedium": true,
+    "categories": [
+      {
+        "code": "GM",
+        "name": "General Merit"
+      },
+      {
+        "code": "1",
+        "name": "Category 1"
+      },
+      {
+        "code": "2A",
+        "name": "Category 2A"
+      },
+      {
+        "code": "2B",
+        "name": "Category 2B"
+      },
+      {
+        "code": "3A",
+        "name": "Category 3A"
+      },
+      {
+        "code": "3B",
+        "name": "Category 3B"
+      },
+      {
+        "code": "SC",
+        "name": "Scheduled Caste (SC)"
+      },
+      {
+        "code": "ST",
+        "name": "Scheduled Tribe (ST)"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "code": "JEE_MAIN",
+    "name": "JEE Main",
+    "rankLabel": "JEE Main Rank",
+    "requiresCategory": true,
+    "requiresGender": true,
+    "requiresRural": false,
+    "requireLocalMedium": false,
+    "categories": [
+      {
+        "code": "GEN",
+        "name": "General"
+      },
+      {
+        "code": "GEN_EWS",
+        "name": "General-EWS"
+      },
+      {
+        "code": "OBC_NCL",
+        "name": "OBC-NCL"
+      },
+      {
+        "code": "SC",
+        "name": "Scheduled Caste (SC)"
+      },
+      {
+        "code": "ST",
+        "name": "Scheduled Tribe (ST)"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "code": "JEE_ADVANCED",
+    "name": "JEE Advanced",
+    "rankLabel": "JEE Advanced Rank",
+    "requiresCategory": true,
+    "requiresGender": true,
+    "requiresRural": false,
+    "requireLocalMedium": false,
+    "categories": [
+      {
+        "code": "GEN",
+        "name": "General"
+      },
+      {
+        "code": "GEN_EWS",
+        "name": "General-EWS"
+      },
+      {
+        "code": "OBC_NCL",
+        "name": "OBC-NCL"
+      },
+      {
+        "code": "SC",
+        "name": "Scheduled Caste (SC)"
+      },
+      {
+        "code": "ST",
+        "name": "Scheduled Tribe (ST)"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "code": "EAMCET",
+    "name": "EAMCET",
+    "rankLabel": "EAMCET Rank",
+    "requiresCategory": true,
+    "requiresGender": true,
+    "requiresRural": false,
+    "requireLocalMedium": false,
+    "categories": [
+      {
+        "code": "OC",
+        "name": "Open Category (OC)"
+      },
+      {
+        "code": "BC_A",
+        "name": "Backward Class A"
+      },
+      {
+        "code": "BC_B",
+        "name": "Backward Class B"
+      },
+      {
+        "code": "BC_C",
+        "name": "Backward Class C"
+      },
+      {
+        "code": "BC_D",
+        "name": "Backward Class D"
+      },
+      {
+        "code": "BC_E",
+        "name": "Backward Class E"
+      },
+      {
+        "code": "SC",
+        "name": "Scheduled Caste (SC)"
+      },
+      {
+        "code": "ST",
+        "name": "Scheduled Tribe (ST)"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "code": "NEET",
+    "name": "NEET",
+    "rankLabel": "NEET Rank",
+    "requiresCategory": true,
+    "requiresGender": true,
+    "requiresRural": false,
+    "requireLocalMedium": false,
+    "categories": [
+      {
+        "code": "GEN",
+        "name": "General"
+      },
+      {
+        "code": "OBC",
+        "name": "Other Backward Class (OBC)"
+      },
+      {
+        "code": "SC",
+        "name": "Scheduled Caste (SC)"
+      },
+      {
+        "code": "ST",
+        "name": "Scheduled Tribe (ST)"
+      },
+      {
+        "code": "EWS",
+        "name": "Economically Weaker Section"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "code": "COMEDK",
+    "name": "COMEDK",
+    "rankLabel": "COMEDK Rank",
+    "requiresCategory": true,
+    "requiresGender": true,
+    "requiresRural": false,
+    "requireLocalMedium": false,
+    "categories": [
+      {
+        "code": "GM",
+        "name": "General Merit"
+      },
+      {
+        "code": "OBC",
+        "name": "Other Backward Class (OBC)"
+      },
+      {
+        "code": "SC",
+        "name": "Scheduled Caste (SC)"
+      },
+      {
+        "code": "ST",
+        "name": "Scheduled Tribe (ST)"
+      }
+    ]
+  }
+]

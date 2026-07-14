@@ -1,0 +1,149 @@
+[
+  {
+    "name": "National Institute of Technology, Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "branch": "Civil Engineering",
+    "type": "NIT",
+    "probability": "HIGH",
+    "closingRank": 13800,
+    "avgPackage": 12.9,
+    "highestPackage": 52.8,
+    "placementRate": 79.8,
+    "seats": 60,
+    "roundRanks": [
+      { "roundNo": 1, "opening": 4970, "closing": 10234 },
+      { "roundNo": 2, "opening": 5300, "closing": 12500 },
+      { "roundNo": 3, "opening": 6100, "closing": 14700 },
+      { "roundNo": 4, "opening": 6800, "closing": 16100 },
+      { "roundNo": 5, "opening": 7400, "closing": 16850 },
+      { "roundNo": 6, "opening": 8200, "closing": 17304 },
+      { "roundNo": 7, "opening": 9100, "closing": 18020 }
+    ]
+  },
+  {
+    "name": "National Institute of Technology, Warangal",
+    "state": "Telangana",
+    "branch": "Electrical Engineering",
+    "type": "NIT",
+    "probability": "MEDIUM",
+    "closingRank": 14850,
+    "avgPackage": 15.2,
+    "highestPackage": 88.0,
+    "placementRate": 91.2,
+    "seats": 80,
+    "roundRanks": [
+      { "roundNo": 1, "opening": 6100, "closing": 11200 },
+      { "roundNo": 2, "opening": 6500, "closing": 12400 },
+      { "roundNo": 3, "opening": 7200, "closing": 13100 },
+      { "roundNo": 4, "opening": 8000, "closing": 13900 },
+      { "roundNo": 5, "opening": 8800, "closing": 14300 },
+      { "roundNo": 6, "opening": 9400, "closing": 14650 },
+      { "roundNo": 7, "opening": 10200, "closing": 14850 }
+    ]
+  },
+  {
+    "name": "National Institute of Technology, Calicut",
+    "state": "Kerala",
+    "branch": "Mechanical Engineering",
+    "type": "NIT",
+    "probability": "HIGH",
+    "closingRank": 15230,
+    "avgPackage": 10.5,
+    "highestPackage": 45.0,
+    "placementRate": 84.5,
+    "seats": 95,
+    "roundRanks": [
+      { "roundNo": 1, "opening": 7100, "closing": 12800 },
+      { "roundNo": 2, "opening": 7800, "closing": 13400 },
+      { "roundNo": 3, "opening": 8400, "closing": 14100 },
+      { "roundNo": 4, "opening": 9000, "closing": 14600 },
+      { "roundNo": 5, "opening": 9800, "closing": 14900 },
+      { "roundNo": 6, "opening": 10500, "closing": 15100 },
+      { "roundNo": 7, "opening": 11200, "closing": 15230 }
+    ]
+  },
+  {
+    "name": "Indian Institute of Information Technology, Bangalore",
+    "state": "Karnataka",
+    "branch": "Computer Science and Engineering",
+    "type": "IIIT",
+    "probability": "HIGH",
+    "closingRank": 15890,
+    "avgPackage": 30.8,
+    "highestPackage": 78.0,
+    "placementRate": 98.5,
+    "seats": 120,
+    "roundRanks": [
+      { "roundNo": 1, "opening": 8200, "closing": 12900 },
+      { "roundNo": 2, "opening": 8900, "closing": 13500 },
+      { "roundNo": 3, "opening": 9500, "closing": 14200 },
+      { "roundNo": 4, "opening": 10200, "closing": 14900 },
+      { "roundNo": 5, "opening": 11100, "closing": 15300 },
+      { "roundNo": 6, "opening": 12000, "closing": 15600 },
+      { "roundNo": 7, "opening": 12900, "closing": 15890 }
+    ]
+  },
+  {
+    "name": "National Institute of Technology, Surathkal",
+    "state": "Karnataka",
+    "branch": "Electronics and Communication Engineering",
+    "type": "NIT",
+    "probability": "MEDIUM",
+    "closingRank": 16240,
+    "avgPackage": 18.2,
+    "highestPackage": 54.5,
+    "placementRate": 93.0,
+    "seats": 75,
+    "roundRanks": [
+      { "roundNo": 1, "opening": 6500, "closing": 11800 },
+      { "roundNo": 2, "opening": 7200, "closing": 12900 },
+      { "roundNo": 3, "opening": 8000, "closing": 13800 },
+      { "roundNo": 4, "opening": 8700, "closing": 14600 },
+      { "roundNo": 5, "opening": 9500, "closing": 15300 },
+      { "roundNo": 6, "opening": 10200, "closing": 15900 },
+      { "roundNo": 7, "opening": 11000, "closing": 16240 }
+    ]
+  },
+  {
+    "name": "Indian Institute of Information Technology, Allahabad",
+    "state": "Uttar Pradesh",
+    "branch": "Information Technology",
+    "type": "IIIT",
+    "probability": "LOW",
+    "closingRank": 9800,
+    "avgPackage": 25.8,
+    "highestPackage": 102.5,
+    "placementRate": 97.2,
+    "seats": 110,
+    "roundRanks": [
+      { "roundNo": 1, "opening": 4200, "closing": 6800 },
+      { "roundNo": 2, "opening": 4800, "closing": 7500 },
+      { "roundNo": 3, "opening": 5400, "closing": 8200 },
+      { "roundNo": 4, "opening": 6100, "closing": 8900 },
+      { "roundNo": 5, "opening": 6800, "closing": 9300 },
+      { "roundNo": 6, "opening": 7400, "closing": 9600 },
+      { "roundNo": 7, "opening": 8100, "closing": 9800 }
+    ]
+  },
+  {
+    "name": "Malaviya National Institute of Technology, Jaipur",
+    "state": "Rajasthan",
+    "branch": "Chemical Engineering",
+    "type": "NIT",
+    "probability": "HIGH",
+    "closingRank": 18200,
+    "avgPackage": 9.2,
+    "highestPackage": 38.0,
+    "placementRate": 78.5,
+    "seats": 70,
+    "roundRanks": [
+      { "roundNo": 1, "opening": 9100, "closing": 13800 },
+      { "roundNo": 2, "opening": 9900, "closing": 14700 },
+      { "roundNo": 3, "opening": 10800, "closing": 15600 },
+      { "roundNo": 4, "opening": 11700, "closing": 16400 },
+      { "roundNo": 5, "opening": 12600, "closing": 17100 },
+      { "roundNo": 6, "opening": 13500, "closing": 17800 },
+      { "roundNo": 7, "opening": 14400, "closing": 18200 }
+    ]
+  }
+]

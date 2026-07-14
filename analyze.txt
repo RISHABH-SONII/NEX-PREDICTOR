@@ -1,0 +1,4 @@
+
+ProcessException: 20 issues found. (ran in 4.6s)
+  Command: flutter analyze
+

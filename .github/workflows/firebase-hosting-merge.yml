@@ -1,0 +1,73 @@
+# This file deploys Flutter Web to Firebase Hosting when code is pushed to main
+
+name: Deploy to Firebase Hosting on merge
+
+# Ensure token has permission to access contents
+permissions:
+  contents: read
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Build Flutter Web
+        run: flutter build web --release
+
+      - name: Validate Firebase service account
+        id: validate_sa
+        env:
+          SA_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_NEXPREDICTOR }}
+        run: |
+          # ensure jq is available
+          if ! command -v jq >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y jq
+          fi
+
+          if [ -z "$SA_JSON" ]; then
+            echo "FIREBASE_SERVICE_ACCOUNT_NEXPREDICTOR secret is empty"
+            exit 1
+          fi
+
+          # Print safe diagnostics
+          echo "Secret length: ${#SA_JSON}"
+          echo "Preview of first 200 chars (masked):"
+          echo "$SA_JSON" | head -c 200
+          echo
+
+          # Extract and expose project_id and client_email as step outputs
+          PROJECT_ID="$(echo "$SA_JSON" | jq -r '.project_id // empty')"
+          CLIENT_EMAIL="$(echo "$SA_JSON" | jq -r '.client_email // empty')"
+
+          if [ -z "$PROJECT_ID" ] || [ -z "$CLIENT_EMAIL" ]; then
+            echo "Failed to extract project_id or client_email from the service account JSON"
+            exit 1
+          fi
+
+          echo "project_id=$PROJECT_ID" >> $GITHUB_OUTPUT
+          echo "client_email=$CLIENT_EMAIL" >> $GITHUB_OUTPUT
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_NEXPREDICTOR }}
+          channelId: live
+          projectId: ${{ steps.validate_sa.outputs.project_id }}

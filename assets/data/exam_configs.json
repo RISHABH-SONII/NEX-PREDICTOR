@@ -1,0 +1,199 @@
+{
+  "JEE_MAIN": {
+    "examType": "JEE_MAIN",
+    "titleSuffix": " (JoSAA)",
+    "collegeTypes": ["NIT", "IIIT", "GFTI"],
+    "degrees": ["B.Tech", "B.Sc + M.Sc", "B.Tech + M.Tech", "B.Tech + MBA", "B.Des"],
+    "branches": [
+      "Computer Science & Allied Branches",
+      "Electronics & Electrical Branches",
+      "Mechanical & Industrial Branches",
+      "Civil & Chemical",
+      "Architecture",
+      "Biotechnology, Biomedical & Life Sciences"
+    ],
+    "states": ["Near My State", "Andaman and Nicobar Islands", "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Karnataka", "Tamil Nadu", "Kerala", "Telangana"],
+    "durations": ["4 Years", "5 Years"],
+    "defaultDomicileState": "Karnataka",
+    "hasPlacementStats": true,
+    "probabilityHighThreshold": 2000,
+    "probabilityMediumThreshold": -1000,
+    "branchMappings": {
+      "Computer Science & Allied Branches": ["computer", "information", "cse", "it", "science"],
+      "Electronics & Electrical Branches": ["electrical", "electronics", "ece", "ee"],
+      "Mechanical & Industrial Branches": ["mechanical", "industrial", "production", "mechanical engineering"],
+      "Civil & Chemical": ["civil", "chemical"],
+      "Architecture": ["architecture"],
+      "Biotechnology, Biomedical & Life Sciences": ["biotechnology", "biomedical", "life science", "bio"]
+    },
+    "defaultFilters": {
+      "collegeTypes": ["NIT", "IIIT", "GFTI"],
+      "durations": ["4 Years"],
+      "degrees": ["B.Tech"],
+      "branches": ["Computer Science & Allied Branches", "Electronics & Electrical Branches"],
+      "states": ["Near My State"]
+    }
+  },
+  "JEE_ADVANCED": {
+    "examType": "JEE_ADVANCED",
+    "titleSuffix": " (JoSAA)",
+    "collegeTypes": ["IIT"],
+    "degrees": ["B.Tech", "B.Sc + M.Sc", "B.Tech + M.Tech", "B.Des"],
+    "branches": [
+      "Computer Science & Allied Branches",
+      "Electronics & Electrical Branches",
+      "Mechanical & Industrial Branches",
+      "Civil & Chemical",
+      "Architecture",
+      "Biotechnology, Biomedical & Life Sciences"
+    ],
+    "states": ["Near My State", "Andaman and Nicobar Islands", "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Karnataka", "Tamil Nadu", "Kerala", "Telangana"],
+    "durations": ["4 Years", "5 Years"],
+    "defaultDomicileState": "Karnataka",
+    "hasPlacementStats": true,
+    "probabilityHighThreshold": 500,
+    "probabilityMediumThreshold": -200,
+    "branchMappings": {
+      "Computer Science & Allied Branches": ["computer", "information", "cse", "it", "science"],
+      "Electronics & Electrical Branches": ["electrical", "electronics", "ece", "ee"],
+      "Mechanical & Industrial Branches": ["mechanical", "industrial", "production", "mechanical engineering"],
+      "Civil & Chemical": ["civil", "chemical"],
+      "Architecture": ["architecture"],
+      "Biotechnology, Biomedical & Life Sciences": ["biotechnology", "biomedical", "life science", "bio"]
+    },
+    "defaultFilters": {
+      "collegeTypes": [],
+      "durations": [],
+      "degrees": [],
+      "branches": [],
+      "states": []
+    }
+  },
+  "KCET": {
+    "examType": "KCET",
+    "titleSuffix": " (KEA)",
+    "collegeTypes": ["Government", "Aided", "Private", "Deemed"],
+    "degrees": ["B.E", "B.Arch", "B.Pharm", "B.Sc Agriculture"],
+    "branches": [
+      "Computer Science & Allied Branches",
+      "Electronics & Electrical Branches",
+      "Mechanical & Industrial Branches",
+      "Civil & Chemical",
+      "Pharmacy",
+      "Agriculture & allied"
+    ],
+    "states": ["Karnataka"],
+    "durations": ["4 Years", "5 Years"],
+    "defaultDomicileState": "Karnataka",
+    "hasPlacementStats": true,
+    "probabilityHighThreshold": 1500,
+    "probabilityMediumThreshold": -500,
+    "branchMappings": {
+      "Computer Science & Allied Branches": ["computer", "information", "cse", "it", "science"],
+      "Electronics & Electrical Branches": ["electrical", "electronics", "ece", "ee"],
+      "Mechanical & Industrial Branches": ["mechanical", "industrial", "production", "mechanical engineering"],
+      "Civil & Chemical": ["civil", "chemical"],
+      "Pharmacy": ["pharmacy", "pharm"],
+      "Agriculture & allied": ["agriculture", "agri", "allied"]
+    },
+    "defaultFilters": {
+      "collegeTypes": [],
+      "durations": [],
+      "degrees": [],
+      "branches": [],
+      "states": []
+    }
+  },
+  "COMEDK": {
+    "examType": "COMEDK",
+    "titleSuffix": " (COMEDK)",
+    "collegeTypes": ["Private", "Deemed"],
+    "degrees": ["B.E", "B.Arch"],
+    "branches": [
+      "Computer Science & Allied Branches",
+      "Electronics & Electrical Branches",
+      "Mechanical & Industrial Branches",
+      "Civil & Chemical",
+      "Architecture"
+    ],
+    "states": ["Karnataka"],
+    "durations": ["4 Years", "5 Years"],
+    "defaultDomicileState": "Karnataka",
+    "hasPlacementStats": true,
+    "probabilityHighThreshold": 1500,
+    "probabilityMediumThreshold": -500,
+    "branchMappings": {
+      "Computer Science & Allied Branches": ["computer", "information", "cse", "it", "science"],
+      "Electronics & Electrical Branches": ["electrical", "electronics", "ece", "ee"],
+      "Mechanical & Industrial Branches": ["mechanical", "industrial", "production", "mechanical engineering"],
+      "Civil & Chemical": ["civil", "chemical"],
+      "Architecture": ["architecture"]
+    },
+    "defaultFilters": {
+      "collegeTypes": [],
+      "durations": [],
+      "degrees": [],
+      "branches": [],
+      "states": []
+    }
+  },
+  "EAMCET": {
+    "examType": "EAMCET",
+    "titleSuffix": " (EAMCET)",
+    "collegeTypes": ["Government", "Private"],
+    "degrees": ["B.Tech", "B.Pharmacy"],
+    "branches": [
+      "Computer Science & Allied Branches",
+      "Electronics & Electrical Branches",
+      "Mechanical & Industrial Branches",
+      "Civil & Chemical",
+      "Pharmacy"
+    ],
+    "states": ["Andhra Pradesh", "Telangana"],
+    "durations": ["4 Years", "5 Years"],
+    "defaultDomicileState": "Andhra Pradesh",
+    "hasPlacementStats": true,
+    "probabilityHighThreshold": 1500,
+    "probabilityMediumThreshold": -500,
+    "branchMappings": {
+      "Computer Science & Allied Branches": ["computer", "information", "cse", "it", "science"],
+      "Electronics & Electrical Branches": ["electrical", "electronics", "ece", "ee"],
+      "Mechanical & Industrial Branches": ["mechanical", "industrial", "production", "mechanical engineering"],
+      "Civil & Chemical": ["civil", "chemical"],
+      "Pharmacy": ["pharmacy", "pharm"]
+    },
+    "defaultFilters": {
+      "collegeTypes": [],
+      "durations": [],
+      "degrees": [],
+      "branches": [],
+      "states": []
+    }
+  },
+  "NEET": {
+    "examType": "NEET",
+    "titleSuffix": " (MCC)",
+    "collegeTypes": ["Government Medical", "Private Medical", "Deemed Medical", "Dental"],
+    "degrees": ["MBBS", "BDS", "BAMS", "BHMS"],
+    "branches": ["General Medicine", "Dental Surgery", "Ayurveda", "Homeopathy"],
+    "states": ["All India Quota", "State Quota"],
+    "durations": ["5.5 Years", "4 Years"],
+    "defaultDomicileState": "Karnataka",
+    "hasPlacementStats": false,
+    "probabilityHighThreshold": 1000,
+    "probabilityMediumThreshold": -500,
+    "branchMappings": {
+      "General Medicine": ["medicine", "mbbs"],
+      "Dental Surgery": ["dental", "surgery", "bds"],
+      "Ayurveda": ["ayurveda", "bams"],
+      "Homeopathy": ["homeopathy", "bhms"]
+    },
+    "defaultFilters": {
+      "collegeTypes": [],
+      "durations": [],
+      "degrees": [],
+      "branches": [],
+      "states": []
+    }
+  }
+}
